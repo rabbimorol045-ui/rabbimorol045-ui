@@ -102,21 +102,17 @@
 
 ---
 
-## 📊 GITHUB ANALYTICS
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="95%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rabbimorol045-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7B2FF7"/>
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rabbimorol045-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=rabbimorol045-ui&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=7B2FF7&currStreakLabel=00D4FF"/>
-
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="95%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="95%" />
 </div>
-
----
 
 ## 🐍 CONTRIBUTION GRAPH
 
