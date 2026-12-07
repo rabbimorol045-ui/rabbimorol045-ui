@@ -1,5 +1,8 @@
 
 <!-- =============== ANIMATED HERO SECTION =============== -->
+<div align="center">
+  <img src="./profile/hero.svg" width="100%" alt="Rabbi Morol Banner"/>
+</div>
 
 <div align="center">
 
