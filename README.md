@@ -1,13 +1,19 @@
 
-<!-- =============== HERO SECTION =============== -->
+<!-- =============== ANIMATED HERO SECTION =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090979,50:00D4FF,100:7B2FF7&text=RABBI%20MOROL&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=00D4FF&strokeWidth=2" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Frontend+Developer+in+Progress;React+%7C+JavaScript+%7C+Node.js;Building+Ideas+Into+Reality" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:090979,50:00D4FF,100:7B2FF7&text=RABBI%20MOROL.&fontColor=FFFFFF&fontSize=65&fontAlignY=40&animation=twinkling&stroke=00D4FF&strokeWidth=2" width="100%"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=700&color=00D4FF&center=true&vCenter=true&width=700&height=60&lines=Code+with+creativity.;Computer+Science+Student;Frontend+Developer+in+Progress;React+%7C+JavaScript+%7C+Node.js;Turning+Ideas+Into+Reality" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:7B2FF7,50:00D4FF,100:090979" width="70%"/>
+
+<br/><br/>
 
 <a href="https://github.com/rabbimorol045-ui">
 <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
@@ -15,7 +21,12 @@
 
 <img src="https://komarev.com/ghpvc/?username=rabbimorol045-ui&style=for-the-badge&color=blueviolet"/>
 
+<br/><br/>
+
+**Code with creativity.**
+
 </div>
+
 
 ---
 
