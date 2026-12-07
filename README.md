@@ -1,10 +1,8 @@
 
 <!-- =============== ANIMATED HERO SECTION =============== -->
-<div align="center">
-  <img src="./profile/hero.svg" width="100%" alt="Rabbi Morol Banner"/>
-</div>
 
-<!-- <div align="center">
+
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:090979,50:00D4FF,100:7B2FF7&text=RABBI%20MOROL.&fontColor=FFFFFF&fontSize=65&fontAlignY=40&animation=twinkling&stroke=00D4FF&strokeWidth=2" width="100%"/>
 
@@ -28,7 +26,7 @@
 
 **Code with creativity.**
 
-</div> -->
+</div>
 
 
 ---
