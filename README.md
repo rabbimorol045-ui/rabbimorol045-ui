@@ -23,35 +23,64 @@
 
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-```javascript
-const rabbi = {
-    name: "Rabbi Morol",
-    country: "Bangladesh 🇧🇩",
-    education: "Computer Science & Technology",
-    role: "Aspiring Software Engineer",
 
-    skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React.js",
-        "Node.js",
-        "Java"
-    ],
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-    currentlyLearning: [
-        "Advanced JavaScript",
-        "React.js",
-        "Backend Development"
-    ],
+<div align="center">
 
-    goal: "Become a Professional Software Engineer"
-};
-```
+<table>
+<tr>
+<td width="60%">
 
-<br clear="right"/>
+### 👋 Hello, I'm Rabbi Morol
+
+🎓 Computer Science & Technology Student
+
+💻 Passionate about Web Development
+
+🌱 Currently exploring React.js & Node.js
+
+🚀 Building modern and responsive websites
+
+🎯 Aspiring Software Engineer
+
+🌍 Based in Bangladesh 🇧🇩
+
+<br/>
+
+**My Philosophy**
+
+"Great things are built one line of code at a time."
+
+</td>
+
+<td width="40%" align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,git,github,vscode&perline=3" width="220"/>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
+
+<h2 align="center">⚡ MY DEVELOPER JOURNEY</h2>
+
+<div align="center">
+
+| Area | Current Focus |
+|:---|:---|
+| 🌐 Frontend | HTML, CSS, JavaScript |
+| ⚛️ Framework | React.js |
+| 🖥️ Backend | Node.js |
+| ☕ Programming | Java |
+| 🛠️ Tools | Git, GitHub, VS Code |
+| 🎯 Goal | Professional Software Engineer |
+
+</div>
+
 
 ## ⚡ TECH STACK & TOOLS
 
